@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Plumbit AI Voice Demo",
+  "description": "A demonstration of Voice AI agents for the plumbing industry, featuring Front Desk and Emergency Dispatch modes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
